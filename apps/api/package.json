@@ -14,12 +14,12 @@
   },
   "dependencies": {
     "@fastify/cookie": "^11.1.5",
-    "@fastify/swagger": "^9.9.5",
+    "@fastify/swagger": "^9.10.0",
     "@tracker/core": "workspace:*",
     "@tracker/db": "workspace:*",
     "@tracker/shared": "workspace:*",
     "drizzle-orm": "^0.45.4",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.9",
     "fastify-type-provider-zod": "^7.0.0",
     "hash-wasm": "^4.13.0",
     "zod": "^4.6.7"
