@@ -15,7 +15,7 @@
     "@tracker/core": "workspace:*",
     "@tracker/db": "workspace:*",
     "@tracker/shared": "workspace:*",
-    "grammy": "^1.46.0"
+    "grammy": "^1.48.0"
   },
   "devDependencies": {
     "drizzle-orm": "^0.45.4",
